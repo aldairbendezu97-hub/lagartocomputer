@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LagartoComputer | Páginas web, tiendas en línea y sistemas</title>
+<meta name="description" content="LagartoComputer diseña y programa páginas web, tiendas en línea, sistemas a medida y apps móviles para negocios en Bolivia. Precios claros y plazos por contrato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfff4;--ink:#10261c;--deep:#0f3d2e;--lime:#b8f03e;--green:#3fbf68;--coral:#ff6b3d;--soft:#eef8e2;--mute:#4a6457}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1f17;--ink:#e9f7ec;--soft:#12302a;--mute:#a9c4b5;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Baloo 2","Nunito Sans",sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+header.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#f2fbe8;padding:10px max(5vw,16px)}
+header.top .in{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:800 22px "Baloo 2",sans-serif;text-decoration:none}
+.brand svg{width:40px;height:40px}
+header nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+header nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 12px;border-radius:99px}
+header nav a:hover{background:#ffffff1f}
+.hero{background:var(--deep);color:#f2fbe8}
+.hero .in{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero p{color:#cfe8d6;font-size:19px}
+.hero svg{width:100%;max-width:440px;justify-self:center}
+.btn{display:inline-block;background:var(--lime);color:var(--deep);font-weight:800;text-decoration:none;padding:14px 24px;border-radius:99px;margin:6px 8px 0 0}
+.btn.ghost{background:transparent;color:#f2fbe8;outline:2px solid #ffffff55}
+.btn:hover{transform:translateY(-2px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:var(--soft);border-radius:22px;padding:24px}
+.card p{margin:0}
+.ico{font-size:34px;line-height:1;margin-bottom:10px}
+.lime{background:var(--lime);color:var(--deep)}
+.lime .card{background:#ffffffa0}
+.deep{background:var(--deep);color:#f2fbe8}
+.deep .card{background:#ffffff14}
+.price{font:800 30px/1.1 "Baloo 2",sans-serif;color:var(--coral);margin:6px 0}
+.card ul{padding-left:20px;margin:10px 0 0}
+.feat{outline:3px solid var(--coral)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;counter-reset:s}
+.flow div{background:#ffffffa0;border-radius:18px;padding:18px;counter-increment:s}
+.flow div::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--deep);color:var(--lime);font:800 18px "Baloo 2";margin-bottom:8px}
+.demo{display:block;text-decoration:none;border-radius:22px;overflow:hidden;background:#ffffff14;transition:transform .2s}
+.demo:hover{transform:translateY(-4px)}
+.demo .shot{height:170px;display:grid;place-items:center;font:800 28px "Baloo 2",sans-serif}
+.demo .txt{padding:18px 22px}
+.demo .txt p{margin:0;color:#cfe8d6}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:30px}
+form{display:grid;gap:12px}
+input,textarea,select{font:inherit;padding:12px 14px;border-radius:12px;border:2px solid #0f3d2e33;background:var(--bg);color:var(--ink)}
+button{font:inherit;font-weight:800;border:0;cursor:pointer}
+footer{background:var(--deep);color:#a9c4b5;padding:28px max(5vw,16px);font-size:15px}
+footer .in{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.wa{position:fixed;right:18px;bottom:18px;z-index:9;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 20px #0005;text-decoration:none;font-size:30px}
+@media(max-width:780px){.hero .in{grid-template-columns:1fr}.hero svg{order:-1;max-width:280px}header nav{margin-left:0}}
+@media(prefers-reduced-motion:no-preference){.blink{animation:b 4s infinite}@keyframes b{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="10" width="34" height="22" rx="5" fill="#b8f03e"/><text x="20" y="27" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="13" fill="#0f3d2e">&lt;/&gt;</text><ellipse cx="18" cy="9" rx="12" ry="4.5" fill="#3fbf68"/><circle cx="29" cy="7" r="3" fill="#fff"/><circle cx="30" cy="7" r="1.5" fill="#0f3d2e"/></svg>
+      LagartoComputer
+    </a>
+    <nav aria-label="Principal">
+      <a href="#servicios">Servicios</a><a href="#precios">Precios</a><a href="#proceso">Cómo trabajamos</a><a href="#portafolio">Portafolio</a><a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band hero" id="inicio">
+  <div class="in">
+    <div>
+      <h1>Tu negocio, en internet y funcionando.</h1>
+      <p>Diseñamos y programamos páginas web, tiendas en línea, sistemas a medida y apps móviles para negocios de Bolivia. Con precio claro desde el primer mensaje y fecha de entrega por contrato.</p>
+      <a class="btn" href="#contacto">Pide tu cotización gratis</a>
+      <a class="btn ghost" href="#portafolio">Ver ejemplos</a>
+    </div>
+    <svg viewBox="0 0 260 250" role="img" aria-label="Mascota de LagartoComputer: un lagarto verde sobre un monitor">
+      <ellipse cx="130" cy="232" rx="78" ry="8" fill="#00000040"/>
+      <rect x="112" y="186" width="36" height="30" fill="#0a2a20"/>
+      <rect x="84" y="212" width="92" height="14" rx="7" fill="#123f30"/>
+      <rect x="34" y="78" width="192" height="118" rx="18" fill="#123f30"/>
+      <rect x="48" y="94" width="164" height="88" rx="8" fill="#b8f03e"/>
+      <rect x="48" y="94" width="164" height="40" rx="8" fill="#d2ff76"/>
+      <text x="130" y="152" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="38" fill="#0f3d2e">&lt;/&gt;</text>
+      <path d="M72 70 C40 66 20 86 24 112 C28 138 58 140 58 118 C58 104 44 104 44 114" fill="none" stroke="#3fbf68" stroke-width="13" stroke-linecap="round"/>
+      <path d="M92 76 L84 98" stroke="#3fbf68" stroke-width="9" stroke-linecap="round"/>
+      <path d="M152 78 L160 100" stroke="#3fbf68" stroke-width="9" stroke-linecap="round"/>
+      <ellipse cx="122" cy="68" rx="56" ry="17" fill="#3fbf68"/>
+      <ellipse cx="118" cy="62" rx="44" ry="7" fill="#7ee08f"/>
+      <circle cx="102" cy="72" r="4" fill="#2a9a52"/><circle cx="124" cy="75" r="3.5" fill="#2a9a52"/><circle cx="146" cy="71" r="4" fill="#2a9a52"/>
+      <g transform="rotate(14 192 76)">
+        <ellipse cx="192" cy="76" rx="30" ry="20" fill="#3fbf68"/>
+        <path d="M200 86 Q212 88 218 80" fill="none" stroke="#0f3d2e" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      <g class="blink" style="transform-origin:194px 64px"><circle cx="194" cy="64" r="10" fill="#fff"/><circle cx="197" cy="65" r="5" fill="#0f3d2e"/><circle cx="199" cy="62" r="1.8" fill="#fff"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="servicios">
+  <div class="in">
+    <h2>Lo que hacemos</h2>
+    <p>Desde una página sencilla para que te encuentren en Google hasta el sistema con el que manejas tu negocio.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🌐</div><h3>Páginas web</h3><p>Web de tu empresa con 4 a 6 secciones. Se ve bien en el celular y trae formulario, mapa y botón de WhatsApp.</p></div>
+      <div class="card"><div class="ico">🚀</div><h3>Landing pages</h3><p>Una sola página para tu campaña, evento o producto. Lista en 5 días.</p></div>
+      <div class="card"><div class="ico">🛒</div><h3>Tiendas en línea</h3><p>Catálogo, carrito y pago con QR o transferencia. Ideal si ya vendes por redes.</p></div>
+      <div class="card"><div class="ico">⚙️</div><h3>Sistemas a medida</h3><p>Inventarios, citas, ventas y reportes, con usuarios y permisos.</p></div>
+      <div class="card"><div class="ico">📱</div><h3>Apps móviles</h3><p>Apps para Android y iPhone conectadas a tu sistema o tienda.</p></div>
+      <div class="card"><div class="ico">🛡️</div><h3>Hosting y mantenimiento</h3><p>Nos encargamos del servidor, el dominio, las copias de seguridad y los cambios pequeños.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band lime" id="precios">
+  <div class="in">
+    <h2>Precios claros</h2>
+    <p>Precios de referencia. Te damos la cotización final por escrito antes de empezar.</p>
+    <div class="grid">
+      <div class="card"><h3>Landing page</h3><div class="price">desde 800 Bs</div><p>Lista en 5 días</p><ul><li>1 página</li><li>Formulario y WhatsApp</li><li>Dominio por 1 año</li></ul></div>
+      <div class="card feat"><h3>Web corporativa ⭐</h3><div class="price">desde 2.000 Bs</div><p>Lista en 2 semanas</p><ul><li>4 a 6 secciones</li><li>Panel para editar textos</li><li>Posicionamiento básico en Google</li></ul></div>
+      <div class="card"><h3>Tienda en línea</h3><div class="price">desde 4.500 Bs</div><p>Lista en 3 a 4 semanas</p><ul><li>Catálogo y carrito</li><li>Pagos con QR</li><li>Capacitación</li></ul></div>
+      <div class="card"><h3>Sistema a medida</h3><div class="price">desde 12.000 Bs</div><p>Listo en 6 a 12 semanas</p><ul><li>Análisis del negocio</li><li>Usuarios y permisos</li><li>Manual de uso</li></ul></div>
+      <div class="card"><h3>App móvil</h3><div class="price">desde 8.000 Bs</div><p>Lista en 4 a 8 semanas</p><ul><li>Android</li><li>iPhone, con costo adicional</li></ul></div>
+      <div class="card"><h3>Mantenimiento</h3><div class="price">desde 150 Bs/mes</div><p>Cuota mensual</p><ul><li>Hosting y copias de seguridad</li><li>Cambios pequeños</li><li>Soporte por WhatsApp</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="proceso">
+  <div class="in">
+    <h2>Cómo trabajamos</h2>
+    <p>Apruebas cada etapa por escrito, así sabes en todo momento en qué punto va tu proyecto.</p>
+    <div class="flow lime" style="background:none">
+      <div style="background:var(--soft)"><b>Conversamos</b><br>Reunión de 30 minutos para entender tu negocio.</div>
+      <div style="background:var(--soft)"><b>Te cotizamos</b><br>Alcance, precio y fecha de entrega por escrito.</div>
+      <div style="background:var(--soft)"><b>Diseñamos</b><br>Ves la maqueta y la apruebas.</div>
+      <div style="background:var(--soft)"><b>Programamos</b><br>Te mostramos avances cada semana.</div>
+      <div style="background:var(--soft)"><b>Entregamos</b><br>Publicación, capacitación y 30 días de garantía.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band deep" id="portafolio">
+  <div class="in">
+    <h2>Ejemplos de lo que podemos hacer</h2>
+    <p>Páginas de muestra para distintos tipos de negocio. Ábrelas en tu celular.</p>
+    <div class="grid">
+      <a class="demo" href="demos/restaurante.html"><div class="shot" style="background:#7a1f12;color:#ffd9a8">🍲 Sabor Andino</div><div class="txt"><h3>Restaurante</h3><p>Menú, reservas por WhatsApp y ubicación.</p></div></a>
+      <a class="demo" href="demos/clinica.html"><div class="shot" style="background:#e6f3fb;color:#0b4f78">🩺 Clínica Vida</div><div class="txt"><h3>Clínica o consultorio</h3><p>Especialidades, médicos y reserva de citas.</p></div></a>
+      <a class="demo" href="demos/tienda.html"><div class="shot" style="background:#ffe14d;color:#222">👟 Paso Urbano</div><div class="txt"><h3>Tienda en línea</h3><p>Catálogo con carrito y pedido por WhatsApp.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contacto">
+  <div class="in contact">
+    <div>
+      <h2>Cuéntanos de tu negocio</h2>
+      <p>Te respondemos el mismo día con una propuesta y un precio. La primera reunión es gratis.</p>
+      <p>📍 Bolivia · atención en persona y por WhatsApp<br>🕘 Lunes a sábado, de 9:00 a 19:00</p>
+      <p style="font-size:14px;color:var(--mute)"><a href="plan.html">Plan de negocio de LagartoComputer</a></p>
+    </div>
+    <form id="f">
+      <input name="n" placeholder="Tu nombre" required>
+      <input name="e" placeholder="Nombre de tu negocio">
+      <select name="s"><option>Página web</option><option>Landing page</option><option>Tienda en línea</option><option>Sistema a medida</option><option>App móvil</option><option>Mantenimiento</option></select>
+      <textarea name="m" rows="4" placeholder="¿Qué necesitas?"></textarea>
+      <button class="btn" type="submit">Enviar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer><div class="in"><span>© 2026 LagartoComputer · Desarrollo web y software</span><span>Hecho con 🦎 en Bolivia</span></div></footer>
+
+<a class="wa" id="wa" href="#contacto" aria-label="Escríbenos por WhatsApp">💬</a>
+
+<script>
+// Cambia este número por el WhatsApp real (código de país + número, sin + ni espacios)
+const WHATSAPP = "59170000000";
+document.getElementById('wa').href = "https://wa.me/" + WHATSAPP;
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const txt = `Hola LagartoComputer, soy ${d.get('n')}${d.get('e') ? ' de ' + d.get('e') : ''}. Me interesa: ${d.get('s')}. ${d.get('m')}`;
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(txt), "_blank");
+});
+</script>
+</body>
+</html>
