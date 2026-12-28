@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promoción de lanzamiento | LagartoComputer</title>
+<meta name="description" content="Tu página web profesional con 20 % de descuento. Promoción de lanzamiento de LagartoComputer, cupos limitados.">
+<link rel="stylesheet" href="ventas.css">
+<style>
+.hero{text-align:center}
+.hero p{margin-inline:auto;font-size:20px}
+.count{display:flex;justify-content:center;gap:12px;margin:24px 0;flex-wrap:wrap}
+.count div{background:#ffffff1a;border-radius:16px;padding:12px 16px;min-width:84px}
+.count b{display:block;font:800 40px/1 "Baloo 2",sans-serif;color:var(--lime)}
+.count span{font-size:13px;color:#cfe8d6}
+.offer{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.offer .card{background:#fff;border:3px solid var(--deep);text-align:center}
+.offer .card.hot{border-color:var(--coral);position:relative}
+.offer .card.hot::before{content:"MÁS PEDIDO";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--coral);color:#fff;font-weight:800;font-size:13px;padding:3px 12px;border-radius:99px}
+.cupos{font-weight:800;color:var(--coral);font-size:19px}
+</style>
+</head>
+<body>
+<div class="top"><div class="in"><a class="brand" href="../index.html">🦎 LagartoComputer</a><a class="btn" style="margin:0;padding:10px 18px" href="#pedir">Quiero la oferta</a></div></div>
+
+<section class="band deep hero">
+  <div class="in">
+    <span class="tag">🔥 Promoción de lanzamiento</span>
+    <h1>Tu página web profesional<br>con <span style="color:var(--lime)">20 % de descuento</span></h1>
+    <p>Solo para los primeros 10 negocios. Diseño, dominio, hosting por un año y botón de WhatsApp incluidos.</p>
+    <div class="count" id="cd" aria-label="Tiempo restante de la promoción">
+      <div><b id="d">00</b><span>días</span></div><div><b id="h">00</b><span>horas</span></div><div><b id="m">00</b><span>minutos</span></div><div><b id="s">00</b><span>segundos</span></div>
+    </div>
+    <p class="cupos" style="color:var(--lime)">Quedan <span id="cupos">7</span> de 10 cupos</p>
+    <a class="btn" href="#pedir">Reservar mi cupo</a>
+  </div>
+</section>
+
+<section class="band" id="pedir">
+  <div class="in">
+    <h2 style="text-align:center">Elige tu paquete</h2>
+    <div class="offer">
+      <div class="card">
+        <h3>Landing page</h3>
+        <p class="old">1.000 Bs</p><div class="new">800 Bs</div>
+        <ul class="check" style="text-align:left"><li>1 página completa</li><li>Formulario y WhatsApp</li><li>Lista en 5 días</li></ul>
+        <a class="btn dark" data-p="Landing page a 800 Bs" href="#">Lo quiero</a>
+      </div>
+      <div class="card hot">
+        <h3>Web corporativa</h3>
+        <p class="old">2.000 Bs</p><div class="new">1.600 Bs</div>
+        <ul class="check" style="text-align:left"><li>Hasta 6 secciones</li><li>Panel para editar textos</li><li>Aparece en Google</li><li>Lista en 2 semanas</li></ul>
+        <a class="btn coral" data-p="Web corporativa a 1.600 Bs" href="#">Lo quiero</a>
+      </div>
+      <div class="card">
+        <h3>Tienda en línea</h3>
+        <p class="old">4.500 Bs</p><div class="new">3.600 Bs</div>
+        <ul class="check" style="text-align:left"><li>Catálogo y carrito</li><li>Pagos con QR</li><li>Lista en 3 a 4 semanas</li></ul>
+        <a class="btn dark" data-p="Tienda en línea a 3.600 Bs" href="#">Lo quiero</a>
+      </div>
+    </div>
+    <p style="text-align:center;margin:24px auto 0;color:var(--mute);font-size:15px">Pagas 50 % al empezar y 50 % al entregar. Primer mes de mantenimiento gratis.</p>
+  </div>
+</section>
+
+<section class="band lime">
+  <div class="in grid">
+    <div class="card"><div class="ico">⏱️</div><h3>Fecha por contrato</h3><p>Si nos atrasamos, te hacemos descuento.</p></div>
+    <div class="card"><div class="ico">📱</div><h3>Perfecta en el celular</h3><p>Así te van a buscar tus clientes.</p></div>
+    <div class="card"><div class="ico">💬</div><h3>Soporte por WhatsApp</h3><p>Te atendemos en tu mismo horario.</p></div>
+  </div>
+</section>
+
+<footer>© 2026 LagartoComputer · Promoción válida hasta agotar cupos o fin del plazo.</footer>
+<a class="wa" id="wa" href="#" aria-label="WhatsApp">💬</a>
+
+<script>
+// ====== EDITA AQUÍ ======
+const WHATSAPP = "59170000000";      // tu número con código de país
+const FIN = new Date("2027-01-31T23:59:00");  // fin de la promoción
+document.getElementById('cupos').textContent = 7;   // cupos que quedan
+// ========================
+const wa = t => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t);
+document.getElementById('wa').href = wa("Hola, quiero información de la promoción");
+document.querySelectorAll('[data-p]').forEach(a => a.href = wa("Hola LagartoComputer, quiero la promoción: " + a.dataset.p));
+const pad = n => String(n).padStart(2, '0');
+const tick = () => {
+  let x = Math.max(0, FIN - new Date()) / 1000;
+  d.textContent = pad(Math.floor(x / 86400)); h.textContent = pad(Math.floor(x % 86400 / 3600));
+  m.textContent = pad(Math.floor(x % 3600 / 60)); s.textContent = pad(Math.floor(x % 60));
+};
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
