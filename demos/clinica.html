@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Vida | Consultorio (demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;background:#f6fbfe;color:#13324a}
+h1,h2,h3{font-family:Poppins,sans-serif;margin:0 0 .4em;line-height:1.15}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+.demo-bar{background:#0f3d2e;color:#b8f03e;text-align:center;font-size:14px;padding:8px 16px}
+.demo-bar a{color:#fff}
+header{background:#fff;border-bottom:1px solid #d7e8f3;padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header b{font:700 22px Poppins,sans-serif;color:#0b4f78}
+header nav a{color:#13324a;text-decoration:none;margin-left:16px;font-weight:600}
+.hero{padding:80px 0;background:linear-gradient(120deg,#e6f3fb,#ffffff)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,5.5vw,56px);color:#0b4f78}
+.hero .big{font-size:150px;text-align:center;line-height:1}
+.btn{display:inline-block;background:#0b84c6;color:#fff;padding:14px 26px;border-radius:12px;font-weight:600;text-decoration:none;border:0;font-size:17px;cursor:pointer}
+section{padding:70px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:#fff;border-radius:16px;padding:22px;border:1px solid #d7e8f3}
+.card p{margin:0;color:#4b6a80;font-size:15px}
+.card .e{font-size:34px}
+.doc{text-align:center}
+.doc .av{width:90px;height:90px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:40px;background:#e6f3fb}
+form{display:grid;gap:12px;max-width:520px}
+input,select{font:inherit;padding:12px;border-radius:10px;border:1px solid #b9d5e6}
+.cta{background:#0b4f78;color:#fff}
+footer{text-align:center;padding:24px;font-size:14px;color:#4b6a80}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .big{display:none}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Página de ejemplo hecha por <a href="../index.html">LagartoComputer 🦎</a>. ¿Quieres una así para tu negocio?</div>
+<header><div class="wrap"><b>🩺 Clínica Vida</b><nav><a href="#esp">Especialidades</a><a href="#medicos">Médicos</a><a href="#cita">Citas</a></nav></div></header>
+<div class="hero"><div class="wrap"><div><h1>Tu salud, atendida a tiempo</h1><p>Consultas de especialidad, laboratorio y ecografía en un solo lugar. Reserva tu cita en línea en menos de un minuto.</p><a class="btn" href="#cita">Reservar cita</a></div><div class="big">🏥</div></div></div>
+<section id="esp"><div class="wrap"><h2>Especialidades</h2><div class="grid">
+<div class="card"><div class="e">👶</div><h3>Pediatría</h3><p>Control del niño sano y vacunas.</p></div>
+<div class="card"><div class="e">❤️</div><h3>Cardiología</h3><p>Electrocardiograma y control de presión.</p></div>
+<div class="card"><div class="e">🤰</div><h3>Ginecología</h3><p>Control prenatal y ecografías.</p></div>
+<div class="card"><div class="e">🦷</div><h3>Odontología</h3><p>Limpieza, curaciones y ortodoncia.</p></div>
+<div class="card"><div class="e">🧪</div><h3>Laboratorio</h3><p>Resultados el mismo día.</p></div>
+<div class="card"><div class="e">🩻</div><h3>Imagenología</h3><p>Rayos X y ecografía.</p></div>
+</div></div></section>
+<section id="medicos" style="background:#fff"><div class="wrap"><h2>Nuestros médicos</h2><div class="grid">
+<div class="card doc"><div class="av">👩‍⚕️</div><h3>Dra. Ana Rojas</h3><p>Pediatra · Lun a Vie</p></div>
+<div class="card doc"><div class="av">👨‍⚕️</div><h3>Dr. Luis Mendoza</h3><p>Cardiólogo · Mar y Jue</p></div>
+<div class="card doc"><div class="av">👩‍⚕️</div><h3>Dra. Carla Vargas</h3><p>Ginecóloga · Lun, Mié y Vie</p></div>
+</div></div></section>
+<section class="cta" id="cita"><div class="wrap"><h2>Reserva tu cita</h2><p>Te confirmamos por WhatsApp.</p>
+<form id="f"><input name="n" placeholder="Nombre del paciente" required><select name="s"><option>Pediatría</option><option>Cardiología</option><option>Ginecología</option><option>Odontología</option><option>Laboratorio</option><option>Imagenología</option></select><input name="d" type="date" required><button class="btn" style="background:#4fd1a5;color:#0b3550">Solicitar cita</button></form>
+</div></section>
+<footer>© 2026 Clínica Vida · Demo de <a href="../index.html">LagartoComputer</a></footer>
+<script>
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);window.open('https://wa.me/59170000000?text='+encodeURIComponent(`Hola, quiero una cita de ${d.get('s')} para ${d.get('n')} el ${d.get('d')}`),'_blank')});
+</script>
+</body>
+</html>
