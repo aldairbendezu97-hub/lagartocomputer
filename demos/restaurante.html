@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabor Andino | Restaurante (demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Lato,system-ui,sans-serif;background:#fff8ee;color:#2b1a12}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;margin:0 0 .4em;line-height:1.1}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+.demo-bar{background:#0f3d2e;color:#b8f03e;text-align:center;font-size:14px;padding:8px 16px}
+.demo-bar a{color:#fff}
+header{background:#7a1f12;color:#ffd9a8;padding:16px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header b{font:800 26px "Playfair Display",serif}
+header nav a{color:#ffd9a8;text-decoration:none;margin-left:16px;font-weight:700}
+.hero{background:linear-gradient(135deg,#7a1f12,#b8401f);color:#fff;padding:90px 0;text-align:center}
+.hero h1{font-size:clamp(40px,7vw,72px)}
+.hero p{font-size:20px;color:#ffe5c4;max-width:40ch;margin:0 auto 24px}
+.btn{display:inline-block;background:#ffb347;color:#2b1a12;padding:14px 26px;border-radius:99px;font-weight:700;text-decoration:none}
+section{padding:70px 0}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.item{background:#fff;border-radius:18px;padding:22px;box-shadow:0 4px 14px #7a1f1214;display:flex;justify-content:space-between;gap:12px}
+.item p{margin:0;color:#6b5146;font-size:15px}
+.item .p{font:800 22px "Playfair Display",serif;color:#b8401f;white-space:nowrap}
+.info{background:#2b1a12;color:#ffe5c4}
+.info .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:30px}
+footer{text-align:center;padding:24px;font-size:14px;color:#6b5146}
+</style>
+</head>
+<body>
+<div class="demo-bar">Página de ejemplo hecha por <a href="../index.html">LagartoComputer 🦎</a>. ¿Quieres una así para tu negocio?</div>
+<header><div class="wrap"><b>🍲 Sabor Andino</b><nav><a href="#menu">Menú</a><a href="#info">Horarios</a><a href="#reserva">Reservas</a></nav></div></header>
+<div class="hero"><div class="wrap"><h1>Comida boliviana de la abuela</h1><p>Platos tradicionales hechos cada día, con ingredientes del mercado.</p><a class="btn" href="#reserva">Reservar mesa</a></div></div>
+<section id="menu"><div class="wrap">
+<h2>Nuestro menú</h2>
+<div class="menu">
+<div class="item"><div><h3>Silpancho</h3><p>Carne apanada, arroz, papa, huevo y ensalada.</p></div><span class="p">35 Bs</span></div>
+<div class="item"><div><h3>Pique macho</h3><p>Para compartir: carne, salchicha, papas, locoto y huevo.</p></div><span class="p">60 Bs</span></div>
+<div class="item"><div><h3>Sopa de maní</h3><p>Con papas fritas y fideo, como en casa.</p></div><span class="p">18 Bs</span></div>
+<div class="item"><div><h3>Majadito</h3><p>Arroz con charque, huevo frito y plátano.</p></div><span class="p">30 Bs</span></div>
+<div class="item"><div><h3>Salteñas (x2)</h3><p>Jugosas, de carne o de pollo.</p></div><span class="p">16 Bs</span></div>
+<div class="item"><div><h3>Api con pastel</h3><p>Api morado caliente y pastel de queso.</p></div><span class="p">14 Bs</span></div>
+</div></div></section>
+<section class="info" id="info"><div class="wrap">
+<div><h2>Horarios</h2><p>Lunes a sábado: 11:30 – 22:00<br>Domingo: 11:30 – 16:00</p></div>
+<div><h2>Dónde estamos</h2><p>Av. Principal #123, zona centro.<br>Estacionamiento para clientes.</p></div>
+<div id="reserva"><h2>Reservas</h2><p>Escríbenos por WhatsApp y te confirmamos la mesa al momento.</p><a class="btn" href="https://wa.me/59170000000?text=Hola,%20quiero%20reservar%20una%20mesa">Reservar por WhatsApp</a></div>
+</div></section>
+<footer>© 2026 Sabor Andino · Demo de <a href="../index.html">LagartoComputer</a></footer>
+</body>
+</html>
