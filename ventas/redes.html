@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anuncios para redes | LagartoComputer</title>
+<link rel="stylesheet" href="ventas.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px;align-items:start}
+.item{display:grid;gap:10px}
+.item .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.item button{background:var(--deep);color:var(--lime);border:0;border-radius:99px;padding:9px 16px;font:800 14px "Nunito Sans";cursor:pointer}
+.ad{position:relative;overflow:hidden;border-radius:14px;box-shadow:0 8px 24px #0f3d2e33;container-type:inline-size;font-family:"Baloo 2","Nunito Sans",sans-serif}
+.sq{aspect-ratio:1}
+.st{aspect-ratio:9/16}
+.ad .pad{position:absolute;inset:0;padding:8cqw;display:flex;flex-direction:column}
+.ad .b{font-size:6cqw;font-weight:800}
+.ad h3{font-size:11cqw;line-height:1;margin:auto 0 3cqw}
+.ad p{font:700 5cqw/1.3 "Nunito Sans",sans-serif;margin:0 0 4cqw;max-width:none}
+.ad .cta{align-self:flex-start;border-radius:99px;padding:2.5cqw 5cqw;font-size:5.4cqw;font-weight:800}
+.ad .big{font-size:24cqw;line-height:1}
+.st h3{font-size:14cqw}
+.st p{font-size:6.4cqw}
+.st .cta{font-size:6.6cqw}
+.st .b{font-size:7cqw}
+</style>
+</head>
+<body>
+<div class="top"><div class="in"><a class="brand" href="../index.html">🦎 LagartoComputer</a><a href="index.html">← Material de ventas</a></div></div>
+
+<section class="band deep">
+  <div class="in">
+    <span class="tag">Kit para redes sociales</span>
+    <h1>Anuncios listos para publicar</h1>
+    <p>Publicaciones cuadradas para el feed de Facebook e Instagram, e historias verticales para Instagram, Facebook, WhatsApp y TikTok. Pulsa <b>Descargar</b> para guardarlas como imagen.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in gal" id="gal"></div>
+</section>
+
+<section class="band lime">
+  <div class="in">
+    <h2>Textos sugeridos para acompañar</h2>
+    <div class="grid">
+      <div class="card"><h3>Publicación</h3><p>¿Tus clientes te buscan en Google y no te encuentran? 🦎 Te hacemos tu página web profesional en 2 semanas, con WhatsApp incluido. Precio claro desde el primer mensaje. Escríbenos 👇</p></div>
+      <div class="card"><h3>Promoción</h3><p>🔥 20 % de descuento para los primeros 10 negocios. Web corporativa a 1.600 Bs con dominio y hosting por un año. ¡Reserva tu cupo hoy!</p></div>
+      <div class="card"><h3>Tienda</h3><p>Deja de mandar fotos una por una 📸. Con tu tienda en línea, el cliente elige, paga con QR y te llega el pedido listo. 🛒</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 LagartoComputer · Kit de anuncios</footer>
+
+<script>
+const ADS = [
+  { f:"sq", n:"post-web", bg:"#0f3d2e", c:"#f2fbe8", a:"#b8f03e", e:"🌐", t:"¿Tu negocio no aparece en Google?", p:"Página web profesional en 2 semanas, con WhatsApp incluido.", k:"Escríbenos hoy" },
+  { f:"sq", n:"post-promo", bg:"#ff6b3d", c:"#fff", a:"#0f3d2e", e:"🔥", t:"20 % de descuento", p:"Tu página web a 1.600 Bs. Solo para 10 negocios.", k:"Reserva tu cupo" },
+  { f:"sq", n:"post-tienda", bg:"#b8f03e", c:"#0f3d2e", a:"#0f3d2e", e:"🛒", t:"Vende las 24 horas", p:"Tienda en línea con carrito y pago con QR.", k:"Pide tu tienda" },
+  { f:"sq", n:"post-sistemas", bg:"#10261c", c:"#e9f7ec", a:"#3fbf68", e:"⚙️", t:"Sal del Excel", p:"Sistemas de inventario, ventas y reportes a tu medida.", k:"Cotiza gratis" },
+  { f:"st", n:"historia-promo", bg:"linear-gradient(170deg,#0f3d2e,#1d6b4a)", c:"#f2fbe8", a:"#b8f03e", e:"🦎", t:"Tu web con 20 % OFF", p:"Diseño, dominio, hosting y WhatsApp incluidos. Cupos limitados.", k:"Desliza y escríbenos" },
+  { f:"st", n:"historia-tienda", bg:"linear-gradient(170deg,#ff6b3d,#ff9a5c)", c:"#fff", a:"#0f3d2e", e:"🛍️", t:"¿Vendes por WhatsApp?", p:"Ten tu propia tienda en línea y deja de responder precio por precio.", k:"Quiero mi tienda" }
+];
+document.getElementById('gal').innerHTML = ADS.map((a, i) => `
+<div class="item">
+  <div class="ad ${a.f}" id="ad${i}" style="background:${a.bg};color:${a.c}">
+    <div class="pad">
+      <div class="b">🦎 LagartoComputer</div>
+      <div class="big" style="margin-top:6cqw">${a.e}</div>
+      <h3>${a.t}</h3>
+      <p>${a.p}</p>
+      <span class="cta" style="background:${a.a};color:${a.a === '#0f3d2e' ? '#b8f03e' : '#0f3d2e'}">${a.k} →</span>
+    </div>
+  </div>
+  <div class="meta"><span>${a.f === 'sq' ? 'Publicación 1080×1080' : 'Historia 1080×1920'}</span><button data-i="${i}">⬇ Descargar</button></div>
+</div>`).join('');
+
+document.getElementById('gal').addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const a = ADS[b.dataset.i], el = document.getElementById('ad' + b.dataset.i);
+  if (!window.html2canvas) { alert('No se pudo cargar la herramienta de descarga. Haz una captura de pantalla.'); return; }
+  b.textContent = 'Generando…';
+  const canvas = await html2canvas(el, { scale: 1080 / el.offsetWidth, backgroundColor: null });
+  const link = document.createElement('a');
+  link.download = 'lagarto-' + a.n + '.png';
+  link.href = canvas.toDataURL('image/png');
+  link.click();
+  b.textContent = '⬇ Descargar';
+});
+</script>
+</body>
+</html>
