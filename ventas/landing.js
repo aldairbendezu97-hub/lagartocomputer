@@ -1,6 +1,6 @@
 // Plantilla de páginas de venta. Cada página define window.L antes de cargar este archivo.
 // ====== EDITA AQUÍ ======
-const WHATSAPP = "59170000000"; // tu número con código de país, sin + ni espacios
+const WHATSAPP = "59170576711"; // tu número con código de país, sin + ni espacios
 // ========================
 (function () {
   const L = window.L;
@@ -56,7 +56,7 @@ const WHATSAPP = "59170000000"; // tu número con código de país, sin + ni esp
 <section class="band deep" style="text-align:center">
   <div class="in">
     <h2>${L.cierre}</h2>
-    <p style="margin-inline:auto">La primera reunión es gratis y sin compromiso.</p>
+    <p style="margin-inline:auto">La primera reunión es gratis y sin compromiso.<br>📱 <a href="https://wa.me/59170576711"><b>70576711</b></a> · <a href="https://wa.me/59175879770"><b>75879770</b></a></p>
     <a class="btn" href="${wa(msg)}">Escribir por WhatsApp</a>
     <a class="btn" style="background:#ffffff1f;color:#fff" href="../index.html#portafolio">Ver ejemplos</a>
   </div>
